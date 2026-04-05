@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MakeoverByBeula | Bridal Makeup & Saree Styling</title>
+    <meta
+      name="description"
+      content="Book bridal makeup, bridesmaid looks, party makeup, hairstyling, saree draping, saree box folding, and saree pre-pleating at MakeoverByBeula."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-nav">
+      <div class="brand">MakeoverByBeula</div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="tag">Professional Bridal Artist</p>
+          <h1>Elegant Bridal Makeup & Saree Styling</h1>
+          <p>
+            Make your special day unforgettable with flawless looks, detailed
+            draping, and personalized beauty services.
+          </p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Book Your Slot</a>
+            <a href="#services" class="btn btn-ghost">Explore Services</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="section-title">
+          <p>What We Offer</p>
+          <h2>Signature Beauty Services</h2>
+        </div>
+        <div class="service-grid">
+          <article class="card">
+            <h3>Bridal Makeup</h3>
+            <p>HD, long-wear bridal glam tailored to your outfit and skin tone.</p>
+          </article>
+          <article class="card">
+            <h3>Bridesmaid Makeup</h3>
+            <p>Coordinated, photo-ready looks for your bridal squad.</p>
+          </article>
+          <article class="card">
+            <h3>Party Makeup</h3>
+            <p>Soft glam to bold evening style for receptions and events.</p>
+          </article>
+          <article class="card">
+            <h3>Hairstyling</h3>
+            <p>Braids, buns, curls, and embellished bridal hairstyles.</p>
+          </article>
+          <article class="card">
+            <h3>Saree Draping</h3>
+            <p>Classic and modern drapes with secure pinning and finishing.</p>
+          </article>
+          <article class="card">
+            <h3>Saree Box Folding</h3>
+            <p>Neat preservation folding to maintain saree shape and fabric care.</p>
+          </article>
+          <article class="card">
+            <h3>Saree Pre-Pleating</h3>
+            <p>Ready-to-wear pleat setup for hassle-free and quick draping.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section portfolio">
+        <div class="section-title">
+          <p>Recent Work</p>
+          <h2>Style Gallery</h2>
+        </div>
+        <p class="portfolio-note">
+          Replace these placeholders with your own makeup images once shared.
+        </p>
+        <div class="gallery" id="gallery">
+          <figure class="gallery-item"><span>Bridal Look 1</span></figure>
+          <figure class="gallery-item"><span>Bridal Look 2</span></figure>
+          <figure class="gallery-item"><span>Saree Draping</span></figure>
+          <figure class="gallery-item"><span>Party Glam</span></figure>
+          <figure class="gallery-item"><span>Hairstyle</span></figure>
+          <figure class="gallery-item"><span>Bridesmaid Look</span></figure>
+        </div>
+      </section>
+
+      <section id="booking" class="section booking">
+        <div class="section-title">
+          <p>Book With Confidence</p>
+          <h2>Confirm via ₹100 Token or Normal Booking</h2>
+        </div>
+
+        <form id="bookingForm" class="booking-form" novalidate>
+          <div class="grid-2">
+            <label>
+              Full Name
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              Phone Number
+              <input type="tel" name="phone" required placeholder="+91" />
+            </label>
+          </div>
+
+          <div class="grid-2">
+            <label>
+              Event Date
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              Event Location
+              <input type="text" name="location" required placeholder="City / Venue" />
+            </label>
+          </div>
+
+          <fieldset>
+            <legend>Select Services</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" name="service" value="Bridal Makeup" /> Bridal Makeup</label>
+              <label><input type="checkbox" name="service" value="Bridesmaid Makeup" /> Bridesmaid Makeup</label>
+              <label><input type="checkbox" name="service" value="Party Makeup" /> Party Makeup</label>
+              <label><input type="checkbox" name="service" value="Hairstyling" /> Hairstyling</label>
+              <label><input type="checkbox" name="service" value="Saree Draping" /> Saree Draping</label>
+              <label><input type="checkbox" name="service" value="Saree Box Folding" /> Saree Box Folding</label>
+              <label><input type="checkbox" name="service" value="Saree Pre-Pleating" /> Saree Pre-Pleating</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Booking Type</legend>
+            <div class="radio-row">
+              <label>
+                <input type="radio" name="bookingType" value="token" checked />
+                Pay ₹100 token advance now
+              </label>
+              <label>
+                <input type="radio" name="bookingType" value="normal" />
+                Normal booking (pay later)
+              </label>
+            </div>
+          </fieldset>
+
+          <label>
+            Additional Notes
+            <textarea name="notes" rows="4" placeholder="Skin type, preferred look, start time..."></textarea>
+          </label>
+
+          <div class="summary" id="summary">
+            Booking summary: <strong>₹100 token advance selected.</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <h3>MakeoverByBeula</h3>
+      <p>Bridal Makeup Artist | Saree Styling Specialist</p>
+      <p>
+        Phone: <a href="tel:+910000000000">+91 00000 00000</a> | Instagram:
+        <a href="#">@makeoverbybeula</a>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
